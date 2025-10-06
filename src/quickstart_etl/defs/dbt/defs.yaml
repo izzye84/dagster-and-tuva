@@ -1,0 +1,6 @@
+type: dagster_dbt.DbtProjectComponent
+
+attributes:
+  project: '{{ project_root }}/tuva_dbt'
+  translation:
+    group_name: "{{ node.fqn[1] if node.fqn|length > 1 else 'default' }}" # '{{ node.schema }}'

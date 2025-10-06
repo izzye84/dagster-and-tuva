@@ -1,0 +1,5 @@
+load_from:
+  - python_package: quickstart_etl.definitions
+    working_directory: ./src
+    
+
